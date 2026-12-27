@@ -1,0 +1,106 @@
+{
+  "name": "businessplans-ai",
+  "version": "1.1.0",
+  "description": "BizAnalyticsAI — Desktop Business Plan Generator powered by AI",
+  "main": "out/main/index.js",
+  "author": "BizAnalyticsAI",
+  "homepage": "https://bizanalyticsai.com.br",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "package:mac": "npm run build && electron-builder --mac --x64 --arm64",
+    "package:linux": "npm run build && electron-builder --linux --x64 --arm64",
+    "package:win": "npm run build && electron-builder --win --x64 --ia32",
+    "package:all": "npm run build && electron-builder --mac --linux --win"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "electron-store": "^8.2.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-vite": "^2.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.3.1"
+  },
+  "build": {
+    "appId": "com.bizanalyticsai.businessplans",
+    "productName": "BusinessPlans AI",
+    "icon": "resources/icon",
+    "copyright": "Copyright © 2025 BizAnalyticsAI",
+    "directories": {
+      "output": "dist"
+    },
+    "protocols": [
+      {
+        "name": "BusinessPlans AI",
+        "schemes": ["bizplans"],
+        "role": "Viewer"
+      }
+    ],
+    "files": [
+      "out/**/*",
+      "resources/**/*",
+      "!resources/icon.icns",
+      "!resources/icon.ico"
+    ],
+    "mac": {
+      "category": "public.app-category.business",
+      "icon": "resources/icon.png",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "target": [
+        { "target": "dmg",  "arch": ["x64", "arm64"] },
+        { "target": "zip",  "arch": ["x64", "arm64"] }
+      ]
+    },
+    "dmg": {
+      "title": "BusinessPlans AI ${version}",
+      "icon": "resources/icon.png",
+      "background": null,
+      "window": { "width": 540, "height": 380 },
+      "contents": [
+        { "x": 140, "y": 190, "type": "file" },
+        { "x": 400, "y": 190, "type": "link", "path": "/Applications" }
+      ]
+    },
+    "win": {
+      "icon": "resources/icon.png",
+      "target": [
+        { "target": "nsis",     "arch": ["x64", "ia32"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BusinessPlans AI"
+    },
+    "linux": {
+      "icon": "resources/icon.png",
+      "category": "Office;Finance",
+      "description": "BusinessPlans AI — Gerador de Planos de Negócio com IA",
+      "maintainer": "BizAnalyticsAI <dev@bizanalyticsai.com.br>",
+      "target": [
+        { "target": "AppImage", "arch": ["x64"] },
+        { "target": "deb",      "arch": ["x64"] },
+        { "target": "rpm",      "arch": ["x64"] },
+        { "target": "tar.gz",   "arch": ["x64"] }
+      ]
+    },
+    "deb": {
+      "depends": ["libgtk-3-0", "libnotify4", "libnss3", "libxss1", "libxtst6", "xdg-utils", "libatspi2.0-0", "libuuid1"]
+    },
+    "rpm": {
+      "depends": ["libnotify", "nss", "libXScrnSaver", "libXtst", "xdg-utils", "at-spi2-core"]
+    }
+  }
+}
