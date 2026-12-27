@@ -1,0 +1,84 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BusinessPlans AI logo</title>
+  <desc id="desc">Logotipo com barras de crescimento, seta ascendente e nós analíticos para o sistema BusinessPlans AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="28" x2="640" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08131D"/>
+      <stop offset="1" stop-color="#0F1726"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#3BC5FF"/>
+      <stop offset="1" stop-color="#0C7CD5"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1FA1FF"/>
+      <stop offset="1" stop-color="#1847C8"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9BE93D"/>
+      <stop offset="1" stop-color="#44B94A"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="196" y1="130" x2="516" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8"/>
+      <stop offset="0.45" stop-color="#27B1FF"/>
+      <stop offset="1" stop-color="#9BE93D"/>
+    </linearGradient>
+    <linearGradient id="node" x1="450" y1="112" x2="538" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B3B63"/>
+      <stop offset="1" stop-color="#16223D"/>
+    </linearGradient>
+    <filter id="glowBlue" x="112" y="44" width="486" height="148" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.64 0 0 0 0 1 0 0 0 0.42 0"/>
+    </filter>
+    <filter id="glowGreen" x="398" y="18" width="176" height="114" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.62 0 0 0 0 0.91 0 0 0 0 0.24 0 0 0 0.38 0"/>
+    </filter>
+  </defs>
+
+  <rect x="20" y="20" width="680" height="180" rx="28" fill="url(#bg)"/>
+  <rect x="20.75" y="20.75" width="678.5" height="178.5" rx="27.25" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <g opacity="0.8">
+    <circle cx="110" cy="46" r="1.5" fill="#3BC5FF"/>
+    <circle cx="630" cy="66" r="1.5" fill="#9BE93D"/>
+    <circle cx="664" cy="146" r="1.5" fill="#3BC5FF"/>
+    <circle cx="84" cy="166" r="1.5" fill="#9BE93D"/>
+  </g>
+
+  <g filter="url(#glowBlue)">
+    <path d="M162 148L212 104L266 116L337 64L403 84L480 30" stroke="#1EA7FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="0.32"/>
+  </g>
+  <g filter="url(#glowGreen)">
+    <path d="M438 92L522 30" stroke="#9BE93D" stroke-width="18" stroke-linecap="round" opacity="0.34"/>
+  </g>
+
+  <g transform="translate(56 42)">
+    <rect x="0" y="84" width="68" height="64" rx="10" fill="url(#bar1)" opacity="0.9"/>
+    <rect x="86" y="48" width="68" height="100" rx="10" fill="url(#bar2)" opacity="0.95"/>
+    <rect x="172" y="10" width="68" height="138" rx="10" fill="url(#bar3)" opacity="0.92"/>
+
+    <path d="M10 132L38 111L75 120L141 59L168 70L234 0" stroke="#0D1530" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 132L38 111L75 120L141 59L168 70L234 0" stroke="url(#arrow)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M226 8L234 0L231 18" stroke="url(#arrow)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="141" cy="59" r="16" fill="#103A8F" stroke="#27B1FF" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(440 74)">
+    <circle cx="46" cy="42" r="26" fill="url(#node)" stroke="#2F4575" stroke-width="2"/>
+    <line x1="24" y1="25" x2="-20" y2="-12" stroke="#334B7C" stroke-width="6" stroke-linecap="round"/>
+    <line x1="72" y1="35" x2="122" y2="18" stroke="#334B7C" stroke-width="6" stroke-linecap="round"/>
+    <line x1="72" y1="49" x2="122" y2="69" stroke="#334B7C" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-28" cy="-18" r="18" fill="#168CF1"/>
+    <circle cx="136" cy="14" r="18" fill="#97E33F"/>
+    <circle cx="136" cy="76" r="18" fill="#1669E8"/>
+  </g>
+
+  <g transform="translate(300 72)">
+    <text x="0" y="34" fill="#F7FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.2">BusinessPlans</text>
+    <text x="284" y="34" fill="#9BE93D" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">AI</text>
+    <text x="0" y="66" fill="#8EA3B8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.8">PLANEJAMENTO DE NEGOCIOS COM IA E ANALISE PREDITIVA</text>
+  </g>
+</svg>
